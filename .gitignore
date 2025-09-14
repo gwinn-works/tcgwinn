@@ -1,0 +1,47 @@
+# ===================================================================
+# This file tells Git which files and folders to ignore.
+# It's crucial for keeping the repository clean from temporary files,
+# build artifacts, and personal user settings.
+# ===================================================================
+
+# C# / .NET / Visual Studio
+# -------------------------
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio temp folder
+.vs/
+
+# NuGet packages folder
+**/packages/*
+# Exclude package target files, but keep the build folder
+!**/packages/build/
+
+# Roslyn files
+*.roslyncodeanalyses.sarif.json
+
+# Rider / JetBrains specific files
+.idea/
+
+# Godot Engine C# / Mono
+# -------------------------
+
+# Godot-specific files
+.mono/
+.import/
+
+# OS-specific files
+# -----------------
+.DS_Store
+Thumbs.db
+
